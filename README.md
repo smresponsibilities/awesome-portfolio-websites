@@ -57,6 +57,7 @@
 - <img src="https://www.worldometers.info/img/flags/in-flag.gif" title="India" height="14px" width="25px" style="border-radius:3px"> [Prashant Sani](https://prashantsani.com/)
 - <img src="https://www.worldometers.info/img/flags/in-flag.gif" title="India" height="14px" width="25px" style="border-radius:3px"> [Aanand Madhav](https://aanandmadhav.com/)
 - <img src="https://www.worldometers.info/img/flags/in-flag.gif" title="India" height="14px" width="25px" style="border-radius:3px"> [Shivam Mahajan](https://shivammahajan.com/)
+- <img src="https://www.worldometers.info/img/flags/in-flag.gif" title="India" height="14px" width="25px" style="border-radius:3px"> [Kartik Jain](https://jkartik.in/)
 - <img src="https://www.worldometers.info/img/flags/uk-flag.gif" title="England" height="14px" width="25px" style="border-radius:3px"> [Albino Tonnina](https://albinotonnina.com/)
 - <img src="https://www.worldometers.info/img/flags/pl-flag.gif" title="Poland" height="14px" width="25px" style="border-radius:3px"> [Kitze](https://kitze.io/)
 - <img src="https://www.worldometers.info/img/flags/pl-flag.gif" title="Poland" height="14px" width="25px" style="border-radius:3px"> [Edwin De Jongh](http://edwindejongh.co/)
@@ -95,6 +96,9 @@
 - <img src="https://www.worldometers.info/img/flags/ch-flag.gif" title="China" height="14px" width="25px" style="border-radius:3px"> [Elliot Hu](https://elliothu.me/)
 
 - <img src="https://www.worldometers.info/img/flags/cn-flag.gif" title="China" height="14px" width="25px" style="border-radius:3px"> [lorde](https://ailorde.com/)
+- <img src="https://www.worldometers.info/img/flags/ar-flag.gif" title="Argentina" height="14px" width="25px" style="border-radius:3px"> [Marcos Raviolo](https://marcosraviolo.com/)
+
+- <img src="https://www.worldometers.info/img/flags/cn-flag.gif" title="China" height="14px" width="25px" style="border-radius:3px"> [Daniel Chen (Xinghuoyuan)](https://www.gaoqiangq.cn) - FDE / full-stack developer (Flutter, iOS, AI deployment), Nanjing, China.
 
 ## 🎨 Designers
 
@@ -111,3 +115,4 @@
 - <img src="https://www.worldometers.info/img/flags/us-flag.gif" title="United States" height="14px" width="25px" style="border-radius:3px"> [Brad Frost](https://bradfrost.com/)
 - <img src="https://www.worldometers.info/img/flags/gg-flag.gif" title="Georgia" height="14px" width="25px" style="border-radius:3px"> [Oleg Vishnevsky](https://lovelyfriendly.com/)
 - <img src="https://www.worldometers.info/img/flags/ri-flag.gif" title="Serbia" height="14px" width="25px" style="border-radius:3px"> [Egor Galiy](https://egor.digital/)
+- <img src="https://www.worldometers.info/img/flags/fr-flag.gif" title="France" height="14px" width="25px" style="border-radius:3px"> [Raphaël Meyrou](https://raphael.meyrou.com/)
